@@ -14,7 +14,7 @@ A collection of small learning projects, each built to solve a real problem and 
 
 | # | Project | Problem it solves | Tools | Status |
 |:-:|---------|-------------------|-------|:------:|
-| 01 | [Project name](projects/01-project-name) | One-line problem | Python | 🟡 In progress |
+| 01 | [First Mobile App](projects/01-first-mobile-app) | One-line problem | Flutter | 🟡 In progress |
 | 02 | *Coming soon* | — | — | 🔮 Planned |
 
 **Status key:** ✅ Done · 🟡 In progress · 🔮 Planned
